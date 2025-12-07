@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <title>Zelora - Home Page</title>
+</head>
+
+<body>
+  <nav>
+    <ul>
+      <div class="nav-left">
+        <img src="logo.png" alt="" />
+      </div>
+      <div class="nav-right">
+        <li><a href="index.html">Home</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Clothes
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="mens.html">Mens</a></li>
+            <li><a class="dropdown-item" href="womens.html">Womens</a></li>
+            <li><a class="dropdown-item" href="kids.html">Kids</a></li>
+          </ul>
+        </li>
+
+        <li><a href="new-arrivals.html">New Arrivals</a></li>
+        <li><a href="sale.html">Sale</a></li>
+        <span>70% OFF</span>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <form class="d-flex" role="search">
+          <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+          <button class="btn btn-outline-success" type="submit">
+            Search
+          </button>
+        </form>
+
+        <i class="ri-shopping-bag-2-fill"></i>
+        <span class="cart-count">0</span>
+        <button class="btn btn-primary" type="button" data-bs-toggle="offcanvas"
+          data-bs-target="#offcanvasWithBothOptions" aria-controls="offcanvasWithBothOptions">
+          <i class="ri-align-justify"></i>
+        </button>
+        <div class="offcanvas offcanvas-start" data-bs-scroll="true" tabindex="-1" id="offcanvasWithBothOptions"
+          aria-labelledby="offcanvasWithBothOptionsLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasWithBothOptionsLabel">
+              Zelora - Clothing Store
+            </h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <li><a href="index.html">Home</a></li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                aria-expanded="false">
+                Clothes
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="mens.html">Mens</a></li>
+                <li><a class="dropdown-item" href="womens.html">Womens</a></li>
+                <li><a class="dropdown-item" href="kids.html">Kids</a></li>
+              </ul>
+            </li>
+
+            <li><a href="new-arrivals.html">New Arrivals</a></li>
+            <li><a href="sale.html">Sale</a></li>
+            <span>70% OFF</span>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <form class="form" role="search">
+              <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+              <button class="btn btn-outline-success" type="submit">
+                Search
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </ul>
+  </nav>
+  <div id="womens_cloth">
+    <h1>Womens Clothes</h1>
+    <div class="womens_cloth_product_section">
+
+      <div class="product-card">
+        <div class="badge">New</div>
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=800" alt="Elegant Formal Blouse">
+        </div>
+        <div class="product-info">
+          <div class="category">Women • Clothing</div>
+          <h2 class="product-name">Elegant Formal Blouse</h2>
+          <div class="price-container">
+            <span class="current-price">₹2,999</span>
+            <span class="old-price">₹4,999</span>
+          </div>
+          <div class="buttons">
+            <button class="btn btn-primar">Add to Cart</button>
+            <button class="btn btn-secondary"><i class="ri-heart-2-line"></i></button>
+          </div>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="badge">Best Seller</div>
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1594633313593-bab3825d0caf?w=800" alt="High Waist Palazzo Pants">
+        </div>
+        <div class="product-info">
+          <div class="category">Women • Clothing</div>
+          <h2 class="product-name">High Waist Palazzo Pants</h2>
+          <div class="price-container">
+            <span class="current-price">₹3,499</span>
+            <span class="old-price">₹5,499</span>
+          </div>
+          <div class="buttons">
+            <button class="btn btn-primar">Add to Cart</button>
+            <button class="btn btn-secondary"><i class="ri-heart-2-line"></i></button>
+          </div>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="badge">Sale</div>
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?w=800" alt="Casual Cotton Top">
+        </div>
+        <div class="product-info">
+          <div class="category">Women • Clothing</div>
+          <h2 class="product-name">Casual Cotton Top</h2>
+          <div class="price-container">
+            <span class="current-price">₹1,999</span>
+            <span class="old-price">₹3,499</span>
+          </div>
+          <div class="buttons">
+            <button class="btn btn-primar">Add to Cart</button>
+            <button class="btn btn-secondary"><i class="ri-heart-2-line"></i></button>
+          </div>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="badge">New</div>
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1506629082955-511b1aa562c8?w=800"
+            alt="Designer Wide Leg Trousers">
+        </div>
+        <div class="product-info">
+          <div class="category">Women • Clothing</div>
+          <h2 class="product-name">Designer Wide Leg Trousers</h2>
+          <div class="price-container">
+            <span class="current-price">₹4,499</span>
+            <span class="old-price">₹6,999</span>
+          </div>
+          <div class="buttons">
+            <button class="btn btn-primar">Add to Cart</button>
+            <button class="btn btn-secondary"><i class="ri-heart-2-line"></i></button>
+          </div>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="badge">Best Seller</div>
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=800"
+            alt="Premium Embroidered Shalwar Kameez">
+        </div>
+        <div class="product-info">
+          <div class="category">Women • Traditional Wear</div>
+          <h2 class="product-name">Premium Embroidered Shalwar Kameez</h2>
+          <div class="price-container">
+            <span class="current-price">₹6,999</span>
+            <span class="old-price">₹9,999</span>
+          </div>
+          <div class="buttons">
+            <button class="btn btn-primar">Add to Cart</button>
+            <button class="btn btn-secondary"><i class="ri-heart-2-line"></i></button>
+          </div>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="badge">New</div>
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1603252109303-2751441dd157?w=800" alt="Classic White Kurta Set">
+        </div>
+        <div class="product-info">
+          <div class="category">Women • Traditional Wear</div>
+          <h2 class="product-name">Classic White Kurta Set</h2>
+          <div class="price-container">
+            <span class="current-price">₹4,499</span>
+            <span class="old-price">₹6,499</span>
+          </div>
+          <div class="buttons">
+            <button class="btn btn-primar">Add to Cart</button>
+            <button class="btn btn-secondary"><i class="ri-heart-2-line"></i></button>
+          </div>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="badge">Premium</div>
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1617127365659-c47fa864d8bc?w=800"
+            alt="Designer Kameez with Dupatta">
+        </div>
+        <div class="product-info">
+          <div class="category">Women • Traditional Wear</div>
+          <h2 class="product-name">Designer Kameez with Dupatta</h2>
+          <div class="price-container">
+            <span class="current-price">₹8,999</span>
+            <span class="old-price">₹12,999</span>
+          </div>
+          <div class="buttons">
+            <button class="btn btn-primar">Add to Cart</button>
+            <button class="btn btn-secondary"><i class="ri-heart-2-line"></i></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <br>
+  <br>
+  <footer>
+    <div class="footer-container">
+
+      <!-- Brand & Newsletter -->
+      <div class="footer-col">
+        <h3>Zelora</h3>
+        <p style="color:#aaa; line-height:1.7; margin-bottom:20px;">
+          Experience luxury redefined. Premium collections handpicked for the elite.
+        </p>
+        <div class="newsletter">
+          <p style="margin-bottom:10px;">Get exclusive offers & updates</p>
+          <form>
+            <input type="email" placeholder="Your email address">
+            <button type="submit">Subscribe</button>
+          </form>
+        </div>
+        <div class="social-links">
+          <a href="#"><i class="ri-instagram-fill"></i></a>
+          <a href="#"><i class="ri-facebook-circle-fill"></i></a>
+          <a href="#"><i class="ri-twitter-fill"></i></a>
+          <a href="#"><i class="ri-youtube-fill"></i></a>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Contact</a></li>
+          <li><a href="#">Track Order</a></li>
+          <li><a href="#">Size Guide</a></li>
+          <li><a href="#">FAQs</a></li>
+        </ul>
+      </div>
+
+      <!-- Shop -->
+      <div class="footer-col">
+        <h3>Shop</h3>
+        <ul>
+          <li><a href="#">New Arrivals</a></li>
+          <li><a href="#">Best Sellers</a></li>
+          <li><a href="#">Sale</a></li>
+          <li><a href="#">Gift Cards</a></li>
+          <li><a href="#">Lookbook</a></li>
+        </ul>
+      </div>
+
+      <!-- Support -->
+      <div class="footer-col">
+        <h3>Support</h3>
+        <ul>
+          <li><a href="#">Shipping Info</a></li>
+          <li><a href="#">Returns & Exchange</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Careers</a></li>
+        </ul>
+      </div>
+
+      <!-- Payment -->
+      <div class="footer-col">
+        <h3>Secure Payment</h3>
+        <p style="margin-bottom:15px; color:#aaa;">We accept all major methods</p>
+        <div class="payment-icons">
+          <img src="https://img.icons8.com/color/48/visa.png" alt="Visa">
+          <img src="https://img.icons8.com/color/48/mastercard.png" alt="Mastercard">
+          <img src="https://img.icons8.com/color/48/paypal.png" alt="PayPal">
+          <img src="https://img.icons8.com/color/48/rupay.png" alt="Rupay">
+          <img src="https://img.icons8.com/color/48/amazon.png" alt="Amazon Pay">
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      © 2025 <strong>Zelora</strong>. All rights reserved. Crafted with passion in India.
+    </div>
+  </footer>
+  <script src="script.js"></script>
+  <script src="animations.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>

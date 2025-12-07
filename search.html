@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Zelora - Search Results</title>
+    <style>
+        .search-header {
+            padding: 40px 0;
+            text-align: center;
+            background: #000;
+            border-bottom: 1px solid #222;
+        }
+
+        .search-header h1 {
+            font-family: 'Cormorant Garamond', serif;
+            color: #fff;
+            font-size: 36px;
+        }
+
+        .search-container {
+            max-width: 1400px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        #search-results {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+        }
+
+        @media (max-width: 1024px) {
+            #search-results {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            #searchresults {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 480px) {
+            #search-results {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="search-header">
+        <h1 id="search-title">Search Results</h1>
+    </div>
+
+    <div class="search-container">
+        <div id="search-results"><!-- Results will be injected here by script.js --></div>
+    </div>
+
+    <footer>
+        <div class="footer-container">
+            <!-- Brand & Newsletter -->
+            <div class="footer-col">
+                <h3>Zelora</h3>
+                <p style="color:#aaa; line-height:1.7; margin-bottom:20px;">Experience luxury redefined. Premium
+                    collections handpicked for the elite. </p>
+                <div class="newsletter">
+                    <p style="margin-bottom:10px;">Get exclusive offers & updates</p>
+                    <form>
+                        <input type="email" placeholder="Your email address">
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+                <div class="social-links">
+                    <a href="#"><i class="ri-instagram-fill"></i></a>
+                    <a href="#"><i class="ri-facebook-circle-fill"></i></a>
+                    <a href="#"><i class="ri-twitter-fill"></i></a>
+                    <a href="#"><i class="ri-youtube-fill"></i></a>
+                </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="#">Track Order</a></li>
+                    <li><a href="#">Size Guide</a></li>
+                    <li><a href="#">FAQs</a></li>
+                </ul>
+            </div>
+
+            <!-- Shop -->
+            <div class="footer-col">
+                <h3>Shop</h3>
+                <ul>
+                    <li><a href="#">New Arrivals</a></li>
+                    <li><a href="#">Best Sellers</a></li>
+                    <li><a href="#">Sale</a></li>
+                    <li><a href="#">Gift Cards</a></li>
+                    <li><a href="#">Lookbook</a></li>
+                </ul>
+            </div>
+
+            <!-- Support -->
+            <div class="footer-col">
+                <h3>Support</h3>
+                <ul>
+                    <li><a href="#">Shipping Info</a></li>
+                    <li><a href="#">Returns & Exchange</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Careers</a></li>
+                </ul>
+            </div>
+
+            <!-- Payment -->
+            <div class="footer-col">
+                <h3>Secure Payment</h3>
+                <p style="margin-bottom:15px; color:#aaa;">We accept all major methods</p>
+                <div class="payment-icons">
+                    <img src="https://img.icons8.com/color/48/visa.png" alt="Visa">
+                    <img src="https://img.icons8.com/color/48/mastercard.png" alt="Mastercard">
+                    <img src="https://img.icons8.com/color/48/paypal.png" alt="PayPal">
+                    <img src="https://img.icons8.com/color/48/rupay.png" alt="Rupay">
+                    <img src="https://img.icons8.com/color/48/amazon.png" alt="Amazon Pay">
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            © 2025 <strong>Zelora</strong>. All rights reserved. Crafted with passion in India.
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

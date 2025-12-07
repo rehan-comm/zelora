@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Zelora - Payment</title>
+</head>
+
+<body>
+    <nav>
+        <ul>
+            <div class="nav-left">
+                <img src="logo.png" alt="" />
+            </div>
+            <div class="nav-right">
+                <li><a href="index.html">Home</a></li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                        aria-expanded="false">
+                        Clothes
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="mens.html">Mens</a></li>
+                        <li><a class="dropdown-item" href="womens.html">Womens</a></li>
+                        <li><a class="dropdown-item" href="kids.html">Kids</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="new-arrivals.html">New Arrivals</a></li>
+                <li><a href="sale.html">Sale</a></li>
+                <span>70% OFF</span>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                    <button class="btn btn-outline-success" type="submit">
+                        Search
+                    </button>
+                </form>
+                <i class="ri-shopping-bag-2-fill"></i>
+                <span class="cart-count">0</span>
+                <button class="btn btn-primary" type="button" data-bs-toggle="offcanvas"
+                    data-bs-target="#offcanvasWithBothOptions" aria-controls="offcanvasWithBothOptions">
+                    <i class="ri-align-justify"></i>
+                </button>
+
+                <div class="offcanvas offcanvas-start" data-bs-scroll="true" tabindex="-1" id="offcanvasWithBothOptions"
+                    aria-labelledby="offcanvasWithBothOptionsLabel">
+                    <div class="offcanvas-header">
+                        <h5 class="offcanvas-title" id="offcanvasWithBothOptionsLabel">
+                            Zelora - Clothing Store
+                        </h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                    </div>
+                    <div class="offcanvas-body">
+                        <li><a href="index.html">Home</a></li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                Clothes
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="mens.html">Mens</a></li>
+                                <li><a class="dropdown-item" href="womens.html">Womens</a></li>
+                                <li><a class="dropdown-item" href="kids.html">Kids</a></li>
+                            </ul>
+                        </li>
+
+                        <li><a href="new-arrivals.html">New Arrivals</a></li>
+                        <li><a href="sale.html">Sale</a></li>
+                        <span>70% OFF</span>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <form class="form" role="search">
+                            <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                            <button class="btn btn-outline-success" type="submit">
+                                Search
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </ul>
+    </nav>
+
+    <div class="payment-container">
+        <h1 class="payment-title">Payment Options</h1>
+
+        <!-- Payment Method Selection -->
+        <div class="payment-methods">
+            <div class="payment-method-card active" id="cod-card" onclick="selectPaymentMethod('cod')">
+                <div class="method-icon">
+                    <i class="ri-hand-coin-line"></i>
+                </div>
+                <h3>Cash on Delivery</h3>
+                <p>Pay when you receive your order</p>
+            </div>
+
+            <div class="payment-method-card" id="card-card" onclick="selectPaymentMethod('card')">
+                <div class="method-icon">
+                    <i class="ri-bank-card-line"></i>
+                </div>
+                <h3>Card Payment</h3>
+                <p>Credit/Debit Card, UPI, Net Banking</p>
+            </div>
+        </div>
+
+        <!-- Cash on Delivery Form -->
+        <div class="payment-form-section" id="cod-form">
+            <h2 class="form-title">Delivery Information</h2>
+            <form id="codForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="customerName">Full Name *</label>
+                        <input type="text" id="customerName" name="customerName" required
+                            placeholder="Enter your full name">
+                    </div>
+                    <div class="form-group">
+                        <label for="customerPhone">Phone Number *</label>
+                        <input type="tel" id="customerPhone" name="customerPhone" required placeholder="03XX-XXXXXXX">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="customerCity">City *</label>
+                        <input type="text" id="customerCity" name="customerCity" required placeholder="Enter your city">
+                    </div>
+                    <div class="form-group">
+                        <label for="customerCountry">Country *</label>
+                        <input type="text" id="customerCountry" name="customerCountry" required
+                            placeholder="Enter your country">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="customerAddress">Complete Address *</label>
+                    <textarea id="customerAddress" name="customerAddress" required
+                        placeholder="House/Flat No, Street, Area" rows="3"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="orderNotes">Order Notes (Optional)</label>
+                    <textarea id="orderNotes" name="orderNotes" placeholder="Any special instructions for delivery"
+                        rows="2"></textarea>
+                </div>
+
+                <button type="submit" class="btn-submit-order">
+                    <i class="ri-check-line"></i> Submit Order
+                </button>
+            </form>
+        </div>
+
+        <!-- Card Payment Section (UI Only) -->
+        <div class="payment-form-section" id="card-form" style="display: none;">
+            <h2 class="form-title">Payment Methods</h2>
+
+            <div class="payment-options-grid">
+                <div class="payment-option">
+                    <i class="ri-bank-card-2-line"></i>
+                    <span>Credit Card</span>
+                </div>
+                <div class="payment-option">
+                    <i class="ri-bank-card-line"></i>
+                    <span>Debit Card</span>
+                </div>
+                <div class="payment-option">
+                    <i class="ri-smartphone-line"></i>
+                    <span>UPI</span>
+                </div>
+                <div class="payment-option">
+                    <i class="ri-bank-line"></i>
+                    <span>Net Banking</span>
+                </div>
+                <div class="payment-option">
+                    <i class="ri-wallet-3-line"></i>
+                    <span>Wallets</span>
+                </div>
+                <div class="payment-option">
+                    <i class="ri-qr-code-line"></i>
+                    <span>QR Code</span>
+                </div>
+            </div>
+
+            <div class="payment-info-message">
+                <i class="ri-information-line"></i>
+                <p>Online payment gateway integration coming soon!</p>
+            </div>
+        </div>
+
+        <!-- Order Summary -->
+        <div class="order-summary-sidebar">
+            <h3>Order Summary</h3>
+            <div id="summary-items"></div>
+            <div class="summary-total">
+                <span>Total Amount:</span>
+                <span id="summary-total-amount">₹0</span>
+            </div>
+        </div>
+    </div>
+
+    <br>
+    <br>
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>Zelora</h3>
+                <p style="color:#aaa; line-height:1.7; margin-bottom:20px;">
+                    Experience luxury redefined. Premium collections handpicked for the elite.
+                </p>
+                <div class="social-links">
+                    <a href="#"><i class="ri-instagram-fill"></i></a>
+                    <a href="#"><i class="ri-facebook-circle-fill"></i></a>
+                    <a href="#"><i class="ri-twitter-fill"></i></a>
+                    <a href="#"><i class="ri-youtube-fill"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="#">Track Order</a></li>
+                    <li><a href="#">FAQs</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Support</h3>
+                <ul>
+                    <li><a href="#">Shipping Info</a></li>
+                    <li><a href="#">Returns & Exchange</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Secure Payment</h3>
+                <p style="margin-bottom:15px; color:#aaa;">We accept all major methods</p>
+                <div class="payment-icons">
+                    <img src="https://img.icons8.com/color/48/visa.png" alt="Visa">
+                    <img src="https://img.icons8.com/color/48/mastercard.png" alt="Mastercard">
+                    <img src="https://img.icons8.com/color/48/paypal.png" alt="PayPal">
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            © 2025 <strong>Zelora</strong>. All rights reserved. Crafted with passion in India.
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+    <script src="payment.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <title>Zelora - Home Page</title>
+</head>
+
+<body>
+  <nav>
+    <ul>
+      <div class="nav-left">
+        <img src="logo.png" alt="" />
+      </div>
+      <div class="nav-right">
+        <li><a href="index.html">Home</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Clothes
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="mens.html">Mens</a></li>
+            <li><a class="dropdown-item" href="womens.html">Womens</a></li>
+            <li><a class="dropdown-item" href="kids.html">Kids</a></li>
+          </ul>
+        </li>
+
+        <li><a href="new-arrivals.html">New Arrivals</a></li>
+        <li><a href="sale.html">Sale</a></li>
+        <span>70% OFF</span>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <form class="d-flex" role="search">
+          <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+          <button class="btn btn-outline-success" type="submit">
+            Search
+          </button>
+        </form>
+
+        <i class="ri-shopping-bag-2-fill"></i>
+        <span class="cart-count">0</span>
+        <button class="btn btn-primary" type="button" data-bs-toggle="offcanvas"
+          data-bs-target="#offcanvasWithBothOptions" aria-controls="offcanvasWithBothOptions">
+          <i class="ri-align-justify"></i>
+        </button>
+        <div class="offcanvas offcanvas-start" data-bs-scroll="true" tabindex="-1" id="offcanvasWithBothOptions"
+          aria-labelledby="offcanvasWithBothOptionsLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasWithBothOptionsLabel">
+              Zelora - Clothing Store
+            </h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <li><a href="index.html">Home</a></li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                aria-expanded="false">
+                Clothes
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="mens.html">Mens</a></li>
+                <li><a class="dropdown-item" href="womens.html">Womens</a></li>
+                <li><a class="dropdown-item" href="kids.html">Kids</a></li>
+              </ul>
+            </li>
+
+            <li><a href="new-arrivals.html">New Arrivals</a></li>
+            <li><a href="sale.html">Sale</a></li>
+            <span>70% OFF</span>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <form class="form" role="search">
+              <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+              <button class="btn btn-outline-success" type="submit">
+                Search
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </ul>
+  </nav>
+  <br>
+  <div id="carouselExampleIndicators" class="carousel slide">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
+        aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+        aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+        aria-label="Slide 3"></button>
+    </div>
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="slider_image_1.avif" class="d-block w-100" alt="slider_image_1" />
+      </div>
+      <div class="carousel-item">
+        <img src="slider_image_2.avif" class="d-block w-100" alt="slider_image_2" />
+      </div>
+      <div class="carousel-item">
+        <img src="slider_image_3.avif" class="d-block w-100" alt="slider_image_3" />
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+      data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+      data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+  </div>
+  <div id="new_arrivals">
+    <h1>New Arrivals</h1>
+    <div class="product_section">
+
+      <!-- Product 1 - Men's Casual Shirt -->
+      <div class="product-card">
+        <div class="badge">New</div>
+        <div class="product-image">
+          <img src="men.png" alt="Men's Casual Shirt">
+        </div>
+        <div class="product-info">
+          <div class="category">Men • Clothing</div>
+          <h2 class="product-name">Premium Casual Shirt</h2>
+          <div class="price-container">
+            <span class="current-price">₹2,499</span>
+            <span class="old-price">₹4,999</span>
+          </div>
+          <div class="buttons">
+            <button class="btn btn-primar">Add to Cart</button>
+            <button class="btn btn-secondary"><i class="ri-heart-2-line"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 2 - Women's Dress -->
+      <div class="product-card">
+        <div class="badge">Trending</div>
+        <div class="product-image">
+          <img src="women.png" alt="Women's Floral Dress">
+        </div>
+        <div class="product-info">
+          <div class="category">Women • Clothing</div>
+          <h2 class="product-name">Floral Summer Dress</h2>
+          <div class="price-container">
+            <span class="current-price">₹3,499</span>
+            <span class="old-price">₹5,999</span>
+          </div>
+          <div class="buttons">
+            <button class="btn btn-primar">Add to Cart</button>
+            <button class="btn btn-secondary"><i class="ri-heart-2-line"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 3 - Kids' Clothing -->
+      <div class="product-card">
+        <div class="badge">Best Seller</div>
+        <div class="product-image">
+          <img src="kids.png" alt="Kids Clothing Set">
+        </div>
+        <div class="product-info">
+          <div class="category">Kids • Clothing</div>
+          <h2 class="product-name">Kids Casual Set</h2>
+          <div class="price-container">
+            <span class="current-price">₹1,499</span>
+            <span class="old-price">₹2,999</span>
+          </div>
+          <div class="buttons">
+            <button class="btn btn-primar">Add to Cart</button>
+            <button class="btn btn-secondary"><i class="ri-heart-2-line"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 4 - Men's Formal Blazer -->
+      <div class="product-card">
+        <div class="badge">Premium</div>
+        <div class="product-image">
+          <img src="mens.png" alt="Men's Formal Blazer">
+        </div>
+        <div class="product-info">
+          <div class="category">Men • Formal Wear</div>
+          <h2 class="product-name">Premium Blazer</h2>
+          <div class="price-container">
+            <span class="current-price">₹8,999</span>
+            <span class="old-price">₹14,999</span>
+          </div>
+          <div class="buttons">
+            <button class="btn btn-primar">Add to Cart</button>
+            <button class="btn btn-secondary"><i class="ri-heart-2-line"></i></button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+  <div id="sale">
+    <br>
+    <h1>Sale 70% OFF</h1>
+    <p>Grab the hottest deals of the season! Our exclusive sale brings you premium quality products at unbeatable
+      prices. Limited stock available — shop now and upgrade your style before the offer ends!</p>
+    <div class="image-sec">
+      <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?w=800" alt="Luxury Heels">
+      <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?w=800" alt="Luxury Heels">
+    </div>
+    <button><a href="#">Go to Sale</a></button>
+  </div>
+  <div id="catigoris">
+    <h1>Top Categories</h1>
+
+    <div class="categories-grid">
+
+      <div class="category-card">
+        <img
+          src="C:/Users/Rehan Gujjar/.gemini/antigravity/brain/f62e0313-5a07-459b-b581-5710215f132e/category_women_1765125037079.png"
+          alt="Women">
+        <div class="category-overlay">
+          <div class="category-name">Women</div>
+          <div class="category-count">248 Products</div>
+        </div>
+      </div>
+
+      <div class="category-card">
+        <img
+          src="C:/Users/Rehan Gujjar/.gemini/antigravity/brain/f62e0313-5a07-459b-b581-5710215f132e/category_men_1765124996309.png"
+          alt="Men">
+        <div class="category-overlay">
+          <div class="category-name">Men</div>
+          <div class="category-count">182 Products</div>
+        </div>
+      </div>
+
+      <div class="category-card">
+        <img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=800" alt="Watches">
+        <div class="category-overlay">
+          <div class="category-name">Watches</div>
+          <div class="category-count">89 Products</div>
+        </div>
+      </div>
+
+      <div class="category-card">
+        <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=800" alt="Bags">
+        <div class="category-overlay">
+          <div class="category-name">Bags</div>
+          <div class="category-count">126 Products</div>
+        </div>
+      </div>
+
+      <div class="category-card">
+        <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=800" alt="Jewelry">
+        <div class="category-overlay">
+          <div class="category-name">Jewelry</div>
+          <div class="category-count">74 Products</div>
+        </div>
+      </div>
+
+      <div class="category-card">
+        <img src="https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?w=800" alt="Kids">
+        <div class="category-overlay">
+          <div class="category-name">Kids</div>
+          <div class="category-count">95 Products</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+  <section class="services-section">
+    <h1>Why Shop With Us</h1>
+    <p>We promise a seamless luxury shopping experience with trust, speed, and care.</p>
+
+    <div class="services-grid">
+
+      <div class="service-card">
+        <div class="icon">🚚</div>
+        <h3>Free Express Shipping</h3>
+        <p>Free worldwide delivery on all orders above ₹5000. Delivered in 2–4 days.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="icon">↩</div>
+        <h3>30-Day Easy Returns</h3>
+        <p>Hassle-free returns & exchanges within 30 days. No questions asked.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="icon">💬</div>
+        <h3>24/7 Customer Support</h3>
+        <p>Our team is here for you anytime via chat, call, or email.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="icon">🔒</div>
+        <h3>100% Secure Payment</h3>
+        <p>Shop with confidence. All transactions are encrypted and safe.</p>
+      </div>
+
+    </div>
+  </section>
+  <br>
+  <br>
+  <footer>
+    <div class="footer-container">
+
+      <!-- Brand & Newsletter -->
+      <div class="footer-col">
+        <h3>Zelora</h3>
+        <p style="color:#aaa; line-height:1.7; margin-bottom:20px;">
+          Experience luxury redefined. Premium collections handpicked for the elite.
+        </p>
+        <div class="newsletter">
+          <p style="margin-bottom:10px;">Get exclusive offers & updates</p>
+          <form>
+            <input type="email" placeholder="Your email address">
+            <button type="submit">Subscribe</button>
+          </form>
+        </div>
+        <div class="social-links">
+          <a href="#"><i class="ri-instagram-fill"></i></a>
+          <a href="#"><i class="ri-facebook-circle-fill"></i></a>
+          <a href="#"><i class="ri-twitter-fill"></i></a>
+          <a href="#"><i class="ri-youtube-fill"></i></a>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Contact</a></li>
+          <li><a href="#">Track Order</a></li>
+          <li><a href="#">Size Guide</a></li>
+          <li><a href="#">FAQs</a></li>
+        </ul>
+      </div>
+
+      <!-- Shop -->
+      <div class="footer-col">
+        <h3>Shop</h3>
+        <ul>
+          <li><a href="#">New Arrivals</a></li>
+          <li><a href="#">Best Sellers</a></li>
+          <li><a href="#">Sale</a></li>
+          <li><a href="#">Gift Cards</a></li>
+          <li><a href="#">Lookbook</a></li>
+        </ul>
+      </div>
+
+      <!-- Support -->
+      <div class="footer-col">
+        <h3>Support</h3>
+        <ul>
+          <li><a href="#">Shipping Info</a></li>
+          <li><a href="#">Returns & Exchange</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Careers</a></li>
+        </ul>
+      </div>
+
+      <!-- Payment -->
+      <div class="footer-col">
+        <h3>Secure Payment</h3>
+        <p style="margin-bottom:15px; color:#aaa;">We accept all major methods</p>
+        <div class="payment-icons">
+          <img src="https://img.icons8.com/color/48/visa.png" alt="Visa">
+          <img src="https://img.icons8.com/color/48/mastercard.png" alt="Mastercard">
+          <img src="https://img.icons8.com/color/48/paypal.png" alt="PayPal">
+          <img src="https://img.icons8.com/color/48/rupay.png" alt="Rupay">
+          <img src="https://img.icons8.com/color/48/amazon.png" alt="Amazon Pay">
+        </div>
+      </div>
+
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
